@@ -12,6 +12,6 @@ p.importante {
     font-weight: 700;
 }
 
-section:last-child {
+section p:last-child {
     font-style: italic;
 }
