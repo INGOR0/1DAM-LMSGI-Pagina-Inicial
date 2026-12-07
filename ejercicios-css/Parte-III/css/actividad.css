@@ -1,0 +1,17 @@
+body {
+    color: #222;
+    font-family: Arial, sans-serif;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+p.importante {
+    background-color: yellow;
+    font-weight: 700;
+}
+
+section:last-child {
+    font-style: italic;
+}

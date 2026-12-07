@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilo.css">
+    <title>Ejercicios Bloque 1 y Bloque 2</title>
+</head>
+<body>
+    <a name="indice"></a>
+    <h1>Índice:</h1>
+    <ol>
+        <li><a href="bloque1/index.html">Ejercicio 1</a></li>
+        <li><a href="#ej2">Ejercicio 2</a></li>
+        <li><a href="#ej3">Ejercicio 3</a></li>
+        <li><a href="#ej4">Ejercicio 4</a></li>
+        <li><a href="#ej5">Ejercicio 5</a></li>
+        <li><a href="#ej6">Ejercicio 6</a></li>
+        <li><a href="#ej7">Ejercicio 7</a></li>
+        <li><a href="Parte-III/actividad.html">Ejercicio 8</a></li>
+    </ol>
+
+    <a name="ej2"></a>
+    <h1>Ejercicio 2</h1>
+    <h2>Enunciado</h2>
+    <p>Observa la siguiente estructura de carpetas de un proyecto web:</p>
+    <pre>
+        <code>
+            proyecto/
+            |-- index.html
+            |-- paginas/
+            |   |-- contacto.html
+            |-- css/
+                |-- estilos.css
+        </code>
+    </pre>
+    
+    <p>Escribe la etiqueta &lt;link&gt; exacta que debes poner para cargar estilos.css desde:</p>
+    <ol type="a">
+        <li>El archivo <code>index.html</code>.</li>
+        <li>El archivo <code>contacto.html</code>.</li>
+    </ol>
+    <h2>Respuesta</h2>
+    <ol type="a">
+        <li>La etiqueta sería <code>&lt;link rel="stylesheet" href="css/estilos.css"&gt;</code>.</li>
+        <li>La etiqueta sería <code>&lt;link rel="stylesheet" href="../css/estilos.css"&gt;</code>.</li>
+    </ol>
+
+    <a name="ej3"></a>
+    <h1>Ejercicio 3</h1>
+    <h2>Enunciado</h2>
+    <p>El siguiente código CSS contiene <b>4 errores o malas prácticas</b> según las normas vistas en clase. Identifícalos y reescribe el código corregido:</p>
+    <pre>
+        <code>
+            /* CABECERA PRINCIPAL */
+            header { background: #0b3d91; color: white }
+            .CajaAviso {
+                color: red
+                font-size: 16px;
+        </code>
+    </pre>
+    <h2>Respuesta</h2>
+    <p>Los errores y malas prácticas encontrados son:</p>
+    <ol>
+        <li>No se hace una declaración por línea usando sangría para la cabecera.</li>
+        <li>Falta un <code>;</code> detrás de <code>white</code> en las propiedades de la cabecera principal.</li>
+        <li>No se pone la primera palabra de la clase <code>.CajaAviso</code> en minúscula.</li>
+        <li>Falta cerrar la llave <code>{</code> con <code>}</code> en la clase <code>.CajaAviso</code>.</li>
+        <li>Falta un <code>;</code> detrás de <code>red</code> en las propiedades de la clase <code>.CajaAviso</code>.</li>
+        <li>Se usa el tamaño <code>16px</code> en la clase <code>.CajaAviso</code> en lugar de usar un tamaño dinámico.</li>
+    </ol>
+    <p><b>Código corregido:</b></p>
+    <pre>
+        <code>
+            /* CABECERA PRINCIPAL */
+            header { 
+                background: #0b3d91; 
+                color: white; 
+            }
+            .cajaAviso {
+                color: red;
+                font-size: 1rem;
+            }
+        </code>
+    </pre>
+
+    <a name="ej4"></a>
+    <h1>Ejercicio 4</h1>
+    <h2>Enunciado</h2>
+    <ol type="a">
+        <li>¿Por qué se recomienda evitar el CSS en línea (<code>style="..."</code>) y priorizar las hojas externas?</li>
+        <li>¿Qué ocurre en un teléfono móvil si omitimos la etiqueta <code>&lt;meta name="viewport"&gt;</code>?</li>
+    </ol>
+    <h2>Respuesta</h2>
+    <ol type="a">
+        <li>Porque supone tener centralizados los estilos y poder reutilizarlos entre distintas páginas sin necesidad de copiar y pegar.</li>
+        <li>El navegador móvil asume que la página fue hecha para escritorio, le da a la página un ancho de 980px y luego la reduce para que quepa. Como resultado, el texto aparece muy pequeño y hay que hacer zoom.</li>
+    </ol>
+    
+    <a name="ej5"></a>
+    <h1>Ejercicio 5</h1>
+    <h2>Enunciado</h2>
+    <p>Sin modificar el HTML, escribe únicamente el <b>selector CSS</b> adecuado para cada caso:</p>
+    <ol>
+        <li>Todos los párrafos (<code>&lt;p&gt;</code>) de la página.</li>
+        <li>El único elemento que tiene el atributo <code>id="pie-pagina"</code>.</li>
+        <li>Todos los elementos que tengan la clase <code>alerta</code>.</li>
+        <li>Todos los enlaces (<code>&lt;a&gt;</code>) que estén dentro de una lista (<code>&lt;ul&gt;</code>), pero no los que estén fuera.</li>
+        <li>Los encabezados <code>&lt;h1&gt;</code>, <code>&lt;h2&gt;</code> y <code>&lt;h3&gt;</code>  a la vez para darles el mismo tipo de letra.</li>
+        <li>El primer elemento <code>&lt;li&gt;</code> de cualquier lista.</li>
+        <li>Un campo <code>&lt;input&gt;</code> cuando el usuario hace clic en él o llega con el tabulador (foco).</li>
+        <li>Todos los párrafos <b>excepto</b> los que tengan la clase <code>.intro</code>.</li>
+    </ol>
+    <h2>Respuesta</h2>
+    <ol>
+        <li><code>p</code></li>
+        <li><code>#pie-pagina</code></li>
+        <li><code>.alerta</code></li>
+        <li><code>li a</code></li>
+        <li><code>h1, h2, h3</code></li>
+        <li><code>li:first-child</code></li>
+        <li><code>input:focus</code></li>
+        <li><code>p:not(.intro)</code></li>
+    </ol>
+
+    <a name="ej6"></a>
+    <h1>Ejercicio 6</h1>
+    <h2>Enunciado</h2>
+    <ol type="a">
+        <li>Dado el siguiente fragmento HTML y las reglas CSS, <b>¿de qué color se verá el texto del párrafo?</b> Justifica tu respuesta según las reglas de especificidad:</li>
+        <pre>
+            <code>
+                &lt;p id="texto-principal" class="destacado"&gt;Hola mundo&lt;/p&gt;
+            </code>
+        </pre>
+        <pre>
+            <code>
+                #texto-principal { color: green; }
+                .destacado { color: blue; }
+                p { color: red; }
+            </code>
+        </pre>
+
+        <li>Ordena correctamente las siguientes reglas para estilizar los estados de un enlace y explica qué pasaría si pusieras <code>:hover</code> antes que <code>:visited</code>:</li>
+        <pre>
+            <code>
+                a:active { color: red; }
+                a:hover { color: orange; }
+                a:link { color: blue; }
+                a:visited { color: purple; }
+            </code>
+        </pre>
+    </ol>
+    <h2>Respuesta</h2>
+    <ol type="a">
+        <li>El texto se verá de color verde. Según las reglas de especificidad de CSS, los selectores de ID tienen mayor especificidad que los selectores de clase y etiqueta. Cuando hay varias reglas que aplican al mismo elemento, la regla con mayor especificidad prevalece.</li>
+        <li>
+            Abajo está el orden corregido. La razón por la cual se usa <code>:visited</code> antes que <code>:hover</code> es que, cuando dos reglas tienen la misma especificidad, se aplica la regla que aparezca más abajo en el CSS (por eso se llama en cascada).
+            Si se pusieran al revés, como está en las reglas desordenadas, un enlace ya visitado no cambiaría de aspecto al pasar el ratón por encima. Sólo funcionaría para enlaces no visitados.  
+        </li>
+        <pre>
+            <code>
+                a:link { color: blue; }
+                a:visited { color: purple; }
+                a:hover { color: orange; }
+                a:active { color: red; }
+            </code>
+        </pre>
+    </ol>
+
+    <a name="ej7"></a>
+    <h1>Ejercicio 7</h1>
+    <h2>Enunciado</h2>
+    <p>Observa el siguiente código:</p>
+    <pre>
+        <code>
+            &lt;div class="contenedor"&gt;
+                &lt;h2&gt;Título&lt;/h2&gt;
+                &lt;p&gt;Un párrafo con un &lt;a href="#"&gt;enlace&lt;/a&gt; dentro.&lt;/p&gt;
+            &lt;/div&gt;
+        </code>
+    </pre>
+    <pre>
+        <code>
+            .contenedor {
+                color: #333333;
+                font-family: Georgia, serif;
+                border: 2px solid black;
+                padding: 20px;
+            }
+        </code>
+    </pre>
+    <ol>
+        <li>¿Heredarán el <code>&lt;h2&gt;</code> y el <code>&lt;p&gt;</code> el color <code>#333333</code> y la fuente <code>Georgia</code>?</li>
+        <li>¿Tendrán el <code>&lt;h2&gt;</code> y el <code>&lt;p&gt;</code> su propio borde negro de <code>2px</code>?</li>
+        <li>¿Por qué el enlace <code>&lt;a&gt;</code> no suele mostrar el color <code>#333333</code> del padre por defecto y qué valor de propiedad usarías en <code>a { color: ...; }</code> para forzar que lo herede?</li>
+    </ol>
+    <h2>Respuesta</h2>
+    <ol>
+        <li>Sí, el encabezado y el párrafo heredarán el color y la fuente del padre.</li>
+        <li>No, puesto que el borde no es heredable, y sólo se aplicará al padre.</li>
+        <li>El color por defecto de un enlace viene predeterminado por estilos propios del navegador, donde se incluye el color específico y el subrayado clásicos. La propiedad que puede usarse es <code>color: inherit</code> en la regla <code>a { color: inherit; }</code>.</code></li>
+    </ol>
+    <p><a href="#indice">Inicio</a></p>
+</body>
+</html>

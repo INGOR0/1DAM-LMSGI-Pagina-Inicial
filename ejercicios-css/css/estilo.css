@@ -1,0 +1,14 @@
+code {
+    background-color: #e7d4f8;
+    border-radius: .25rem;
+}
+
+pre {
+    background-color: #e7d4f8;
+    border-radius: .25rem;
+    border-top: solid .125rem #b575f0;
+    border-right: solid .125rem #b575f0;
+    border-bottom: solid .125rem #b575f0;
+    border-left: solid .25rem #4a0b85;
+
+}
